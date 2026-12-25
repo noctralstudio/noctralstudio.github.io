@@ -3,3 +3,4 @@
 # Eski satirlari silebilirsin: almis olan tekrar alamaz.
 # kimlik | kod ozeti ya da HERKES | odul | son gun ya da - | mesaj
 20261225-221500-0001 | adda2abbd6a63d406b85d524 | elmas=2000 | - | Noctral Studio'dan hediye!
+20261226-000500-0002 | 5995e06d09aa75f628e190d9 | elmas=5000 | - | Noctral Studio'dan hediye!
