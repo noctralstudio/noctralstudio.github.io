@@ -1,0 +1,5 @@
+# FARMEZE HEDIYE LISTESI
+# Satirlari Admin Paneli > Hediye hazirla uretir. Yeni satiri en alta yapistir, kaydet.
+# Eski satirlari silebilirsin: almis olan tekrar alamaz.
+# kimlik | kod ozeti ya da HERKES | odul | son gun ya da - | mesaj
+20261225-221500-0001 | adda2abbd6a63d406b85d524 | elmas=2000 | - | Noctral Studio'dan hediye!
